@@ -1,0 +1,17 @@
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import 'bootstrap/dist/css/bootstrap.min.css';
+import './styles/style.css';
+import { Router } from './router.jsx';
+import { CartProvider } from './components/CartContext.jsx';
+import App from './App.jsx';
+
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <React.StrictMode>
+    <Router>
+      <CartProvider>
+        <App />
+      </CartProvider>
+    </Router>
+  </React.StrictMode>
+);
